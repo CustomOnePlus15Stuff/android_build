@@ -34,46 +34,28 @@ $(call inherit-product-if-exists, frameworks/base/data/keyboards/keyboards.mk)
 $(call inherit-product-if-exists, frameworks/webview/chromium/chromium.mk)
 
 PRODUCT_PACKAGES += \
-    android.software.window_magnification.prebuilt.xml \
-    BasicDreams \
-    BlockedNumberProvider \
-    BluetoothMidiService \
-    BookmarkProvider \
     BuiltInPrintService \
-    CalendarProvider \
     cameraserver \
     CameraExtensionsProxy \
     CaptivePortalLogin \
     CertInstaller \
+<<<<<<< HEAD
     CredentialManager \
     DeviceAsWebcam \
     DeviceDiagnostics \
+=======
+>>>>>>> 8eb038d40d (Remove even more useless shit to me and update)
     DocumentsUI \
-    DownloadProviderUi \
-    EasterEgg \
     ExternalStorageProvider \
-    FusedLocation \
     InputDevices \
-    KeyChain \
     librs_jni \
-    ManagedProvisioning \
     MmsService \
     MtpService \
-    MusicFX \
-    PacProcessor \
     preinstalled-packages-platform-handheld-system.xml \
-    PrintRecommendationService \
-    PrintSpooler \
-    PrivateSpace \
-    ProxyHandler \
     screenrecord \
     SecureElement \
-    SharedStorageBackup \
     SimAppDialog \
     TeleService \
-    UserDictionaryProvider \
-    VpnDialogs \
-    vr \
 
 ifeq ($(RELEASE_ACONFIG_INCLUDE_CONTACTS_PICKER_APP),true)
   PRODUCT_PACKAGES += ContactsPicker
