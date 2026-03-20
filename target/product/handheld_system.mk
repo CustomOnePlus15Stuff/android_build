@@ -39,16 +39,6 @@ PRODUCT_PACKAGES += \
     CameraExtensionsProxy \
     CaptivePortalLogin \
     CertInstaller \
-<<<<<<< HEAD
-<<<<<<< HEAD
-    CredentialManager \
-    DeviceAsWebcam \
-    DeviceDiagnostics \
-=======
->>>>>>> 8eb038d40d (Remove even more useless shit to me and update)
-=======
-    CredentialManager \
->>>>>>> 112a2cc6d5 (-_- Add back CredentialManager)
     DocumentsUI \
     ExternalStorageProvider \
     InputDevices \
