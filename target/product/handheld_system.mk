@@ -39,6 +39,7 @@ PRODUCT_PACKAGES += \
     CameraExtensionsProxy \
     CaptivePortalLogin \
     CertInstaller \
+    CredentialManager \
     DocumentsUI \
     ExternalStorageProvider \
     InputDevices \
