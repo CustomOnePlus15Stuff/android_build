@@ -42,6 +42,7 @@ PRODUCT_PACKAGES += \
     CredentialManager \
     DocumentsUI \
     ExternalStorageProvider \
+    FusedLocation \
     InputDevices \
     librs_jni \
     MmsService \
