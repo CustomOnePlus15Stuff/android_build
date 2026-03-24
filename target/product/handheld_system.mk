@@ -52,6 +52,7 @@ PRODUCT_PACKAGES += \
     SecureElement \
     SimAppDialog \
     TeleService \
+    VpnDialogs 
 
 ifeq ($(RELEASE_ACONFIG_INCLUDE_CONTACTS_PICKER_APP),true)
   PRODUCT_PACKAGES += ContactsPicker
