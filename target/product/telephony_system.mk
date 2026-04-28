@@ -18,5 +18,6 @@
 # hardware, and install on the system partition.
 
 PRODUCT_PACKAGES := \
+    CarrierDefaultApp \
     com.android.cellbroadcast \
     CellBroadcastLegacyApp 
