@@ -18,6 +18,10 @@
 # hardware, and install to the system_ext partition.
 
 # /system_ext packages
+PRODUCT_PACKAGES += \
+    CarrierConfig \
+
+# /system_ext packages
 PRODUCT_PACKAGES_SHIPPING_API_LEVEL_34 += \
     hwservicemanager \
     android.hidl.allocator@1.0-service \
