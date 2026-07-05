@@ -1378,11 +1378,24 @@ def PartitionMapFromTargetFiles(target_files_dir):
       "system_dlkm": ["SYSTEM_DLKM", "SYSTEM/system_dlkm"],
   }
   partition_map = {}
-  for partition, subdirs in possible_subdirs.items():
-    for subdir in subdirs:
-      if os.path.exists(os.path.join(target_files_dir, subdir)):
-        partition_map[partition] = subdir
-        break
+
+  if isinstance(target_files_dir, zipfile.ZipFile):
+    namelist = target_files_dir.namelist()
+    for partition, subdirs in possible_subdirs.items():
+      for subdir in subdirs:
+        # Zip entries are always forward-slash separated, and directory
+        # entries in the archive end with a trailing "/".
+        prefix = subdir + "/"
+        if any(name.startswith(prefix) for name in namelist):
+          partition_map[partition] = subdir
+          break
+  else:
+    for partition, subdirs in possible_subdirs.items():
+      for subdir in subdirs:
+        if os.path.exists(os.path.join(target_files_dir, subdir)):
+          partition_map[partition] = subdir
+          break
+
   return partition_map
 
 
